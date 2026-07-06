@@ -1,0 +1,35 @@
+ASSESSMENT HISTORY REPORT
+===============================
+
+Candidate  : Sneha
+Assessment : Python Advanced
+Score      : 89
+Completed  : 2026-07-03 11:10
+--------------------------------------
+Candidate  : Kevin
+Assessment : Database Test
+Score      : 95
+Completed  : 2026-07-02 16:20
+--------------------------------------
+Candidate  : Pavithra
+Assessment : Java Fundamentals
+Score      : 91
+Completed  : 2026-07-01 14:15
+--------------------------------------
+Candidate  : Arun Pandi
+Assessment : React Assessment
+Score      : 84
+Completed  : 2026-06-30 09:45
+--------------------------------------
+Candidate  : Vivek
+Assessment : Python Basics
+Score      : 88
+Completed  : 2026-06-28 10:30
+--------------------------------------
+
+SUMMARY
+===============================
+Total Assessments : 5
+Highest Score     : 95
+Top Candidate     : Kevin
+Average Score     : 89.4

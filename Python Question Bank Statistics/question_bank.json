@@ -1,0 +1,30 @@
+[
+    {
+        "question": "What is Python?",
+        "category": "Python"
+    },
+    {
+        "question": "Explain OOP concepts.",
+        "category": "Java"
+    },
+    {
+        "question": "What is SQL JOIN?",
+        "category": "Database"
+    },
+    {
+        "question": "Difference between List and Tuple?",
+        "category": "Python"
+    },
+    {
+        "question": "Explain React Components.",
+        "category": "React"
+    },
+    {
+        "question": "What is Flexbox?",
+        "category": "CSS"
+    },
+    {
+        "question": "Explain Dictionaries.",
+        "category": "Python"
+    }
+]

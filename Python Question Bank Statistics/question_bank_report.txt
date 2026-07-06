@@ -1,0 +1,10 @@
+QUESTION BANK REPORT
+=============================
+
+Python : 3
+Java : 1
+Database : 1
+React : 1
+CSS : 1
+
+Total Questions : 7

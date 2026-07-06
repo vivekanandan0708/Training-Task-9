@@ -1,0 +1,32 @@
+[
+    {
+        "candidate": "Vivek",
+        "assessment": "Python Basics",
+        "score": 88,
+        "completed_on": "2026-06-28 10:30"
+    },
+    {
+        "candidate": "Pavithra",
+        "assessment": "Java Fundamentals",
+        "score": 91,
+        "completed_on": "2026-07-01 14:15"
+    },
+    {
+        "candidate": "Arun Pandi",
+        "assessment": "React Assessment",
+        "score": 84,
+        "completed_on": "2026-06-30 09:45"
+    },
+    {
+        "candidate": "Kevin",
+        "assessment": "Database Test",
+        "score": 95,
+        "completed_on": "2026-07-02 16:20"
+    },
+    {
+        "candidate": "Sneha",
+        "assessment": "Python Advanced",
+        "score": 89,
+        "completed_on": "2026-07-03 11:10"
+    }
+]
